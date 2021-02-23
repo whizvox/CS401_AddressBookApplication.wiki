@@ -33,7 +33,21 @@ http://csweb01.csueastbay.edu/~zh8985/project1/docs/
 
 # Section D: Working Screenshots
 
-(WIP)
+## D.1: Work Instance 1
+
+![](http://csweb01.csueastbay.edu/~zh8985/project1/screenshots/1.png)
+
+## D.2: Work Instance 2
+
+![](http://csweb01.csueastbay.edu/~zh8985/project1/screenshots/2.png)
+
+## D.3: Work Instance 3
+
+![](http://csweb01.csueastbay.edu/~zh8985/project1/screenshots/3.png)
+
+## D.4: Work Instance 4
+
+![](http://csweb01.csueastbay.edu/~zh8985/project1/screenshots/4.png)
 
 # Section E: Commit History
 
