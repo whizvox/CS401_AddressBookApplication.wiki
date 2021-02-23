@@ -16,6 +16,12 @@ After performing basic tests, the application appears to be fully working. Still
   * Stores contact information, such as first name, last name, address (`Address`), phone number, and e-mail address.
 * `Menu`
   * Contains a bunch of helper methods for usage in the terminal menu portion of this application.
+* `AddressTest`
+  * Test cases for the `Address` class
+* `AddressBookTest`
+  * Test cases for the `AddressBook` class
+* `AddressEntryTest`
+  * Test cases for the `AddressEntry` class
 
 # Section B: JavaDoc Link
 
