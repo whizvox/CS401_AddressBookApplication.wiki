@@ -51,7 +51,9 @@ http://csweb01.csueastbay.edu/~zh8985/project1/docs/
 
 # Section E: Commit History
 
-(WIP)
+![List of commits](http://csweb01.csueastbay.edu/~zh8985/project1/screenshots/commits.png)
+
+![Code tree](http://csweb01.csueastbay.edu/~zh8985/project1/screenshots/codetree.png)
 
 # Section F: Demonstrate Project
 
