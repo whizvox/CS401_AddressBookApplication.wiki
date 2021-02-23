@@ -29,7 +29,7 @@ http://csweb01.csueastbay.edu/~zh8985/p1docs/
 
 # Section C: UML/Design
 
-(WIP)
+![UML diagram for Address Book Application](http://csweb01.csueastbay.edu/~zh8985/project1/assets/design.svg)
 
 # Section D: Working Screenshots
 
