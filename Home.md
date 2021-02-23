@@ -1,0 +1,38 @@
+# Section A: Description
+
+## A.1: State of System
+
+After performing basic tests, the application appears to be fully working. Still need to perform more exhaustive testing with the main menu, but all standard tests so far pass just fine.
+
+## A.2 List of Classes
+
+* `Address`
+  * Stores address-related information, including street address, city name, state code, and ZIP code.
+* `AddressBook`
+  * Stores all address entries in a single list. Allows adding new entries, removing entries (based on either last name or equity), querying and return a list of entries from the list, and reading entries from a file.
+* `AddressBookApplication`
+  * The main class of the project. Also contains an `#init(String)` static method for reading from a file.
+* `AddressEntry`
+  * Stores contact information, such as first name, last name, address (`Address`), phone number, and e-mail address.
+* `Menu`
+  * Contains a bunch of helper methods for usage in the terminal menu portion of this application.
+
+# Section B: JavaDoc Link
+
+(WIP)
+
+# Section C: UML/Design
+
+(WIP)
+
+# Section D: Working Screenshots
+
+(WIP)
+
+# Section E: Commit History
+
+(WIP)
+
+# Section F: Demonstrate Project
+
+(WIP)
