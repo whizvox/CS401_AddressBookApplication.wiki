@@ -25,7 +25,7 @@ After performing basic tests, the application appears to be fully working. Still
 
 # Section B: JavaDoc Link
 
-http://csweb01.csueastbay.edu/~zh8985/p1docs/
+http://csweb01.csueastbay.edu/~zh8985/project1/docs/
 
 # Section C: UML/Design
 
