@@ -41,4 +41,4 @@ http://csweb01.csueastbay.edu/~zh8985/project1/docs/
 
 # Section F: Demonstrate Project
 
-(WIP)
+https://www.youtube.com/watch?v=y7KXG3wjMK8
