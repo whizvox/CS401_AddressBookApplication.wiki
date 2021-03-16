@@ -17,4 +17,4 @@ The application is feature complete and well-tested.
 
 # Scrum Board
 
-Work in progress!
+![Scrum board](http://csweb01.csueastbay.edu/~zh8985/project2/scrumboard.png)
