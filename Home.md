@@ -2,6 +2,8 @@
 
 # [[Code Documentation]]
 
+# [[Design]]
+
 # [[Working]]
 
 # [[Demonstration]]
